@@ -4,7 +4,7 @@ from collections  import defaultdict, Counter
 # sort list
 # multiply first 3 entries
 
-with open('input.txt', 'r') as f: 
+with open('input_day1.txt', 'r') as f: 
     input = f.readlines()
 
 def remove_newlines(entries):
