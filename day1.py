@@ -1,4 +1,4 @@
-from collections  import defaultdict, Counter
+from collections import Counter
 #count the number of times an ID appears
 # put count in list
 # sort list
