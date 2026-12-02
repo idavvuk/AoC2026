@@ -4,6 +4,7 @@ from collections  import defaultdict, Counter
 # sort list
 # multiply first 3 entries
 
+#Part 1
 with open('input_day1.txt', 'r') as f: 
     input = f.readlines()
 
@@ -24,6 +25,14 @@ def mult_ids(ids):
     for i in ids: 
         sum = sum * i 
     return sum
-        
 
 print(mult_ids(top_three_ids))
+
+
+#Part 2
+bottom_three_counts = c.most_common()[:-4:-1]
+bottom_three_ids = [x[0] for x in bottom_three_counts]
+bottom_three_ids = [int(x) for x in bottom_three_ids] #convert to ints
+
+print(mult_ids(bottom_three_ids))
+
