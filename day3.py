@@ -20,3 +20,18 @@ def count_squares(grid):
     return count
 
 print(count_squares(input))
+
+#Part 2
+def trees(grid):
+    positions = set() 
+    for r in range(0,len(grid)): 
+            for c in range(0,len(grid[0])):
+                if grid[r][c] == '#':
+                    positions.add((r,c))
+    return positions 
+
+def count_squares2(grid):
+    count = 0
+    trees(grid)
+    
+    
