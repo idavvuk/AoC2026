@@ -32,6 +32,21 @@ def trees(grid):
 
 def count_squares2(grid):
     count = 0
-    trees(grid)
-    
+    positions = trees(grid)
+    for position1 in positions:
+        for position2 in positions:
+            dr = position2[0] - position1[0]
+            dc = position2[1] - position1[1]
+            if dr < 0 or dc < 1:
+                continue
+            tr = dc 
+            tc = -dr 
+            corner3 = (position2[0] + tr, position2[1] + tc)
+            corner4 = (position1[0] + tr, position1[1] + tc)
+            if corner3 in positions and corner4 in positions:
+                count += 1
+    return count
+
+print(count_squares2(input))
+
     
